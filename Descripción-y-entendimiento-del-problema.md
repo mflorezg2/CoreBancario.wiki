@@ -8,3 +8,8 @@ Laura Martínez es una usuaria de banca digital que maneja sus finanzas personal
 
 ### Empresas
 Andrés Pérez es dueño o administrador de un pequeño negocio que recibe pagos frecuentes y necesita validar cada cobro en segundos para evitar discusiones en caja. Busca pagos instantáneos con confirmación verificable, trazabilidad por transacción y un historial que le facilite la conciliación diaria y el control de ingresos. Sus mayores dolores son la incertidumbre sobre si el pago quedó confirmado en el momento de la venta, las conciliaciones manuales entre canales y la falta de registros sólidos para responder a reclamos o auditorías internas.
+
+## Oportunidad de la mimplementación del Blockchain
+La oportunidad de implementar blockchain en este problema es usarlo como una capa de registro compartido para los “pesos tokenizados”, de modo que cada emisión, transferencia y redención quede trazada, auditable e inmutable. Esto ayuda a mantener consistencia entre canales y plataformas, reduciendo errores, duplicidades y la necesidad de conciliaciones manuales.
+
+Para Laura, blockchain aporta confirmación rápida y un comprobante verificable (referencia e historial claro) que disminuye la incertidumbre sobre si el dinero llegó. Para Andrés, permite validar pagos en segundos en caja con trazabilidad por transacción y facilita la conciliación diaria, dando más control y soporte ante reclamos o auditorías.
