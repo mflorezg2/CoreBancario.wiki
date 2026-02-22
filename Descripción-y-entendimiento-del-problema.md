@@ -3,8 +3,8 @@ Hoy en día, aunque las transferencias entre personas y pagos digitales son comu
 En este contexto, surge la necesidad de explorar un modelo en el que los saldos en pesos puedan representarse digitalmente y transferirse de forma ágil entre usuarios, manteniendo siempre una relación clara y verificable entre el “dinero digital” y el saldo registrado en el sistema bancario. Por ello, este proyecto propone desarrollar un prototipo de “pesos tokenizados” que permita realizar transferencias rápidas y registrar de manera confiable cada operación, evaluando su comportamiento y consistencia en un entorno simulado cercano a un escenario real.
 
 ## Clientes
-###Personas naturales
+### Personas naturales
 Laura Martínez es una usuaria de banca digital que maneja sus finanzas personales desde el celular y usa WhatsApp como canal principal para comunicarse. Su prioridad es enviar y recibir dinero rápido, con confirmación inmediata y un comprobante claro (referencia e historial) que le dé tranquilidad y le permita verificar qué pasó si surge un problema. Le frustran las demoras, la falta de claridad del estado de la transacción y no saber si el dinero realmente llegó o cuándo se reflejará en su saldo.
 
-###Empresas
+### Empresas
 Andrés Pérez es dueño o administrador de un pequeño negocio que recibe pagos frecuentes y necesita validar cada cobro en segundos para evitar discusiones en caja. Busca pagos instantáneos con confirmación verificable, trazabilidad por transacción y un historial que le facilite la conciliación diaria y el control de ingresos. Sus mayores dolores son la incertidumbre sobre si el pago quedó confirmado en el momento de la venta, las conciliaciones manuales entre canales y la falta de registros sólidos para responder a reclamos o auditorías internas.
