@@ -13,3 +13,8 @@ Andrés Pérez es dueño o administrador de un pequeño negocio que recibe pagos
 La oportunidad de implementar blockchain en este problema es usarlo como una capa de registro compartido para los “pesos tokenizados”, de modo que cada emisión, transferencia y redención quede trazada, auditable e inmutable. Esto ayuda a mantener consistencia entre canales y plataformas, reduciendo errores, duplicidades y la necesidad de conciliaciones manuales.
 
 Para Laura, blockchain aporta confirmación rápida y un comprobante verificable (referencia e historial claro) que disminuye la incertidumbre sobre si el dinero llegó. Para Andrés, permite validar pagos en segundos en caja con trazabilidad por transacción y facilita la conciliación diaria, dando más control y soporte ante reclamos o auditorías.
+
+## Solución propuesta
+La solución propuesta es desarrollar un prototipo de “pesos tokenizados”: representar saldos en pesos de forma digital (tokens) para que puedan transferirse rápidamente entre usuarios y, al mismo tiempo, registrar cada operación de manera confiable, trazable y auditable.
+
+El prototipo busca que exista siempre una relación clara y verificable entre el “dinero digital” (los tokens) y el saldo registrado en el sistema bancario, evitando inconsistencias cuando el dinero pasa por diferentes plataformas o canales. Para validar que esto funcione, se plantea evaluar el comportamiento y la consistencia de estas transferencias en un entorno simulado cercano a un escenario real, midiendo aspectos como confirmación, historial y control de errores/duplicidades
