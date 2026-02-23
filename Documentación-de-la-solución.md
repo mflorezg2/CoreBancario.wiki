@@ -49,3 +49,5 @@ Objetivos específicos
 
 # Planeador
 <img width="621" height="341" alt="image" src="https://github.com/user-attachments/assets/69d8197e-0917-4d67-b3d4-e4edd3ab8b00" />
+
+# Tecnologías 
