@@ -4,7 +4,7 @@ Hoy en día, aunque las transferencias entre personas y los pagos digitales son 
 En este contexto, surge la necesidad de explorar una plataforma en la que los usuarios puedan interactuar de manera directa, permitiendo transacciones ágiles y garantizando disponibilidad e integridad. Bajo esta perspectiva, una red descentralizada como blockchain resulta una alternativa interesante, ya que facilita estos objetivos y, además, ofrece ventajas adicionales mediante la implementación de smart contracts.
 
 # Alternativa Bre-B
-Esta alternativa es ampliamente utilizada hoy en día, ya que permite el envío de dinero entre diferentes entidades bancarias, ayudando a reducir demoras, costos, problemas de interoperabilidad y complejidad operativa. En general, es una solución efectiva; sin embargo, su principal limitación es que se basa en una red centralizada, por lo que depende de una infraestructura y un operador central para su funcionamiento.
+Esta alternativa es ampliamente utilizada hoy en día, ya que permite el envío de dinero entre diferentes entidades bancarias, ayudando a reducir demoras, costos, problemas de interoperabilidad y complejidad operativa. En general, es una solución efectiva; sin embargo, su principal limitación es que se basa en una red centralizada, por lo que depende de una infraestructura y un operador central para su funcionamiento, además de tener un límite diario dado por el banco de la republica por 11.552.000.
 
 # Beneficios de una red descentralizada frente a una centralizada
 * Disponibilidad: Al ser un servicio descentralizado, no depende de un servidor central. Esto reduce el riesgo de quedar fuera de servicio por causas como ataques DoS/DDoS, caída de la base de datos, fallos del proveedor o problemas de infraestructura. En un contexto bancario esto es especialmente importante, ya que una indisponibilidad puede afectar operaciones críticas y generar pérdidas económicas significativas.
@@ -15,18 +15,16 @@ Esta alternativa es ampliamente utilizada hoy en día, ya que permite el envío 
 
 * Tolerancia a fallos: En un sistema centralizado, si falla el componente principal, el servicio puede caerse por completo. En cambio, un sistema descentralizado puede seguir funcionando incluso si fallan múltiples nodos o componentes, siempre que exista redundancia suficiente y mecanismos de recuperación adecuados.
 
+# Caso típico
+Laura Martínez es una usuaria de banca digital que maneja sus finanzas personales desde el celular. Su prioridad es enviar y recibir dinero rápidamente, con confirmación inmediata y un comprobante claro (referencia e historial). Un día, Laura debía pagar sus recibos y tenía plazo hasta el 21 de enero; sin embargo, ese día el banco donde tenía su dinero se cayó y no pudo realizar el pago de sus servicios. Como consecuencia, le tocó pagar una multa bastante grande.
+
 
 ## Clientes
-### Personas naturales
-Laura Martínez es una usuaria de banca digital que maneja sus finanzas personales desde el celular y usa WhatsApp como canal principal para comunicarse. Su prioridad es enviar y recibir dinero rápido, con confirmación inmediata y un comprobante claro (referencia e historial) que le dé tranquilidad y le permita verificar qué pasó si surge un problema. Le frustran las demoras, la falta de claridad del estado de la transacción y no saber si el dinero realmente llegó o cuándo se reflejará en su saldo.
+Andres tiene una puesto en la universidad donde vende galletas, él por lo general cuando vende u agalleta solo recibe dinero mediante transferencias, ya que dice que le han estafado varias veces con dinero falso.
 
-### Empresas
-Andrés Pérez es dueño o administrador de un pequeño negocio que recibe pagos frecuentes y necesita validar cada cobro en segundos para evitar discusiones en caja. Busca pagos instantáneos con confirmación verificable, trazabilidad por transacción y un historial que le facilite la conciliación diaria y el control de ingresos. Sus mayores dolores son la incertidumbre sobre si el pago quedó confirmado en el momento de la venta, las conciliaciones manuales entre canales y la falta de registros sólidos para responder a reclamos o auditorías internas.
+Maria esta interesada en comprar una galleta, por lo que le va a enviar dinero 
 
-## Oportunidad de la implementación del Blockchain
-La oportunidad de implementar blockchain en este problema es usarlo como una capa de registro compartido para los “pesos tokenizados”, de modo que cada emisión, transferencia y redención quede trazada, auditable e inmutable. Esto ayuda a mantener consistencia entre canales y plataformas, reduciendo errores, duplicidades y la necesidad de conciliaciones manuales.
 
-Para Laura, blockchain aporta confirmación rápida y un comprobante verificable (referencia e historial claro) que disminuye la incertidumbre sobre si el dinero llegó. Para Andrés, permite validar pagos en segundos en caja con trazabilidad por transacción y facilita la conciliación diaria, dando más control y soporte ante reclamos o auditorías.
 
 ## Solución propuesta
 La solución propuesta es desarrollar un prototipo de “pesos tokenizados”: representar saldos en pesos de forma digital (tokens) para que puedan transferirse rápidamente entre usuarios y, al mismo tiempo, registrar cada operación de manera confiable, trazable y auditable.
