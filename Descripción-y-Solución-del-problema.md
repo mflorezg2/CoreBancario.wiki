@@ -3,6 +3,11 @@ Hoy en día, aunque las transferencias entre personas y los pagos digitales son 
 
 En este contexto, surge la necesidad de explorar una plataforma en la que los usuarios puedan interactuar de manera directa, permitiendo transacciones ágiles y garantizando disponibilidad e integridad. Bajo esta perspectiva, una red descentralizada como blockchain resulta una alternativa interesante, ya que facilita estos objetivos y, además, ofrece ventajas adicionales mediante la implementación de smart contracts.
 
+## Solución propuesta
+La solución propuesta es desarrollar un prototipo de “pesos tokenizados”: representar saldos en pesos de forma digital (tokens) para que puedan transferirse rápidamente entre usuarios y, al mismo tiempo, registrar cada operación de manera confiable, trazable y auditable.
+
+El prototipo busca que exista siempre una relación clara y verificable entre el “dinero digital” (los tokens) y el saldo registrado en el sistema bancario, evitando inconsistencias cuando el dinero pasa por diferentes plataformas o canales. Para validar que esto funcione, se plantea evaluar el comportamiento y la consistencia de estas transferencias en un entorno simulado cercano a un escenario real, midiendo aspectos como confirmación, historial y control de errores/duplicidades
+
 # Alternativa Bre-B
 Esta alternativa es ampliamente utilizada hoy en día, ya que permite el envío de dinero entre diferentes entidades bancarias, ayudando a reducir demoras, costos, problemas de interoperabilidad y complejidad operativa. En general, es una solución efectiva; sin embargo, su principal limitación es que se basa en una red centralizada, por lo que depende de una infraestructura y un operador central para su funcionamiento, además de tener un límite diario dado por el banco de la republica por 11.552.000.
 
@@ -18,15 +23,12 @@ Esta alternativa es ampliamente utilizada hoy en día, ya que permite el envío 
 # Caso típico
 Laura Martínez es una usuaria de banca digital que maneja sus finanzas personales desde el celular. Su prioridad es enviar y recibir dinero rápidamente, con confirmación inmediata y un comprobante claro (referencia e historial). Un día, Laura debía pagar sus recibos y tenía plazo hasta el 21 de enero; sin embargo, ese día el banco donde tenía su dinero se cayó y no pudo realizar el pago de sus servicios. Como consecuencia, le tocó pagar una multa bastante grande.
 
-
-## Clientes
+##Caso de uso
+####  "Clientes"
 Andres tiene una puesto en la universidad donde vende galletas, él por lo general cuando vende u agalleta solo recibe dinero mediante transferencias, ya que dice que le han estafado varias veces con dinero falso.
 
-Maria esta interesada en comprar una galleta, por lo que le va a enviar dinero 
+Maria está interesada en comprar una galleta, por lo que le va a enviar dinero a andrés mediante
 
 
 
-## Solución propuesta
-La solución propuesta es desarrollar un prototipo de “pesos tokenizados”: representar saldos en pesos de forma digital (tokens) para que puedan transferirse rápidamente entre usuarios y, al mismo tiempo, registrar cada operación de manera confiable, trazable y auditable.
 
-El prototipo busca que exista siempre una relación clara y verificable entre el “dinero digital” (los tokens) y el saldo registrado en el sistema bancario, evitando inconsistencias cuando el dinero pasa por diferentes plataformas o canales. Para validar que esto funcione, se plantea evaluar el comportamiento y la consistencia de estas transferencias en un entorno simulado cercano a un escenario real, midiendo aspectos como confirmación, historial y control de errores/duplicidades
