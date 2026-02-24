@@ -3,6 +3,9 @@ Hoy en día, aunque las transferencias entre personas y los pagos digitales son 
 
 En este contexto, surge la necesidad de explorar una plataforma en la que los usuarios puedan interactuar de manera directa, permitiendo transacciones ágiles y garantizando disponibilidad e integridad. Bajo esta perspectiva, una red descentralizada como blockchain resulta una alternativa interesante, ya que facilita estos objetivos y, además, ofrece ventajas adicionales mediante la implementación de smart contracts.
 
+# Alternativa Bre-B
+Esta alternativa es ampliamente utilizada hoy en día, ya que permite el envío de dinero entre diferentes entidades bancarias, ayudando a reducir demoras, costos, problemas de interoperabilidad y complejidad operativa. En general, es una solución efectiva; sin embargo, su principal limitación es que se basa en una red centralizada, por lo que depende de una infraestructura y un operador central para su funcionamiento.
+
 # Beneficios de una red descentralizada frente a una centralizada
 * Disponibilidad: Al ser un servicio descentralizado, no depende de un servidor central. Esto reduce el riesgo de quedar fuera de servicio por causas como ataques DoS/DDoS, caída de la base de datos, fallos del proveedor o problemas de infraestructura. En un contexto bancario esto es especialmente importante, ya que una indisponibilidad puede afectar operaciones críticas y generar pérdidas económicas significativas.
 
