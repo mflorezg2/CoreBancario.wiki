@@ -1,6 +1,17 @@
-# Descripción del problema
-Hoy en día, aunque las transferencias entre personas y pagos digitales son comunes, muchos procesos siguen dependiendo de intermediarios, horarios operativos, conciliaciones entre sistemas y validaciones que pueden introducir demoras, costos y complejidad. Además, cuando el dinero se mueve entre diferentes plataformas o canales, se vuelve necesario asegurar que los saldos y registros se mantengan consistentes, trazables y auditables para evitar errores, duplicidades o inconsistencias.
-En este contexto, surge la necesidad de explorar un modelo en el que los saldos en pesos puedan representarse digitalmente y transferirse de forma ágil entre usuarios, manteniendo siempre una relación clara y verificable entre el “dinero digital” y el saldo registrado en el sistema bancario. Por ello, este proyecto propone desarrollar un prototipo de “pesos tokenizados” que permita realizar transferencias rápidas y registrar de manera confiable cada operación, evaluando su comportamiento y consistencia en un entorno simulado cercano a un escenario real.
+# Descripción
+Hoy en día, aunque las transferencias entre personas y los pagos digitales son comunes, muchos procesos aún dependen de intermediarios, horarios operativos, conciliaciones entre sistemas y validaciones que pueden introducir demoras, costos y complejidad. Además, cuando el dinero se mueve entre diferentes plataformas o canales (en su mayoría centralizados), la caída de alguno de estos servicios puede impedir la realización de transacciones.
+
+En este contexto, surge la necesidad de explorar una plataforma en la que los usuarios puedan interactuar de manera directa, permitiendo transacciones ágiles y garantizando disponibilidad e integridad. Bajo esta perspectiva, una red descentralizada como blockchain resulta una alternativa interesante, ya que facilita estos objetivos y, además, ofrece ventajas adicionales mediante la implementación de smart contracts.
+
+# Beneficios de una red descentralizada frente a una centralizada
+* Disponibilidad: Al ser un servicio descentralizado, no depende de un servidor central. Esto reduce el riesgo de quedar fuera de servicio por causas como ataques DoS/DDoS, caída de la base de datos, fallos del proveedor o problemas de infraestructura. En un contexto bancario esto es especialmente importante, ya que una indisponibilidad puede afectar operaciones críticas y generar pérdidas económicas significativas.
+
+* Seguridad: Un sistema centralizado concentra la información en un solo punto, lo que facilita el trabajo de atacantes internos o externos para acceder a datos valiosos. En contraste, en una red descentralizada la información se encuentra distribuida, lo que reduce el impacto de comprometer un único componente y dificulta el acceso no autorizado a toda la información.
+
+* Escalabilidad horizontal: En un sistema descentralizado, la incorporación de nuevos nodos o participantes puede contribuir a aumentar la capacidad total del sistema, permitiendo escalar de forma horizontal al añadir más recursos (cómputo, almacenamiento o ancho de banda).
+
+* Tolerancia a fallos: En un sistema centralizado, si falla el componente principal, el servicio puede caerse por completo. En cambio, un sistema descentralizado puede seguir funcionando incluso si fallan múltiples nodos o componentes, siempre que exista redundancia suficiente y mecanismos de recuperación adecuados.
+
 
 ## Clientes
 ### Personas naturales
